@@ -2,9 +2,9 @@
 # the PyAutoEyes dashboard. Do not edit by hand: rerun
 # `bash gallery/gallery_run.sh --all` (or `python gallery/gallery_build.py`).
 schema: 1
-generated: '2026-12-20'
+generated: '2026-12-22'
 rendered_with:
-  autofit: 2026.12.20.1
+  autofit: 2026.12.22.1
 figure_count: 49
 figures:
 - file: scripts/ep/images/visualization/ep_plotter/graph_model_prior_factors.png
@@ -197,14 +197,14 @@ figures:
   producer: scripts/samples/visualization.py
   domain: samples
   source: dynesty_static
-  bytes: 108782
-  sha256: ffe519496107086fddafd5d479bf5977742f7860f004c1989b340c47b6e25553
+  bytes: 102581
+  sha256: 1e579a8f684a51ad6c37f359b7ed8e1ec61b384ec9f2612c1b40fd6951c6a1a2
 - file: scripts/samples/images/visualization/dynesty_static/corner_cornerpy.png
   producer: scripts/samples/visualization.py
   domain: samples
   source: dynesty_static
-  bytes: 48874
-  sha256: 6c640c56e8be237508151758c41ec2cb232561db30de663072a210b767b60b58
+  bytes: 48661
+  sha256: fb9763926603cad760990eefa8986a5fd1ef0f42b6a5145f7e304ea2acd1a47b
 - file: scripts/samples/images/visualization/emcee/corner_anesthetic.png
   producer: scripts/samples/visualization.py
   domain: samples
@@ -263,8 +263,8 @@ figures:
   producer: scripts/samples/visualization.py
   domain: samples
   source: nautilus
-  bytes: 111379
-  sha256: d7c7fa87ba34a8505b69d9a46fe0ecd06a72d7e78f5f5dc59bcc3ba9850f5508
+  bytes: 111260
+  sha256: 30bcf4a1514939911dc9360767a04b7039e5ec7b288bffa97f51af41a48fd898
 - file: scripts/samples/images/visualization/nautilus/corner_cornerpy.png
   producer: scripts/samples/visualization.py
   domain: samples
@@ -275,14 +275,14 @@ figures:
   producer: scripts/samples/visualization.py
   domain: samples
   source: zeus
-  bytes: 130216
-  sha256: 4e87dfcad643d898f57586dac389c35dbc04b954deb8702e648fba50528222e8
+  bytes: 134991
+  sha256: 5908b691b011efd810a3df225c42896823c2d4a88baf74e81ac796a2fcdeae5a
 - file: scripts/samples/images/visualization/zeus/corner_cornerpy.png
   producer: scripts/samples/visualization.py
   domain: samples
   source: zeus
-  bytes: 69576
-  sha256: c83045a5e8116d23c91ed3bdb61bcfd009afce119472f242d4d30e2b42407cb6
+  bytes: 78982
+  sha256: 99b1d0c673730c7da7b9301646627f71dc25529987e82c5f2b15b8e4c367f6a7
 - file: scripts/visualizer/images/visualization/data.png
   producer: scripts/visualizer/visualization.py
   domain: visualizer
@@ -299,5 +299,5 @@ figures:
   producer: scripts/visualizer/visualization.py
   domain: visualizer
   source: ''
-  bytes: 43433
-  sha256: 17723206ea64ec6acf040569684019c66451623e3ccb92996b7acc2f173f4498
+  bytes: 43467
+  sha256: 8bb7403f642165d465cca7215589099f1c50806d7d163d5f5b530e8f1d0a430d
